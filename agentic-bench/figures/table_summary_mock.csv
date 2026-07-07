@@ -1,0 +1,4 @@
+task_type,turns,tool_calls,total_attempts,prompt_tokens,gen_tokens,model_latency_s,tool_latency_s
+research_summarize,7,6.0,6.42,10940.0,1105.0,13.59,2.12
+support_resolution,5,4.0,4.25,3920.0,611.0,7.38,1.15
+transaction_flow,5,3.0,3.25,3560.0,494.0,5.96,1.29
